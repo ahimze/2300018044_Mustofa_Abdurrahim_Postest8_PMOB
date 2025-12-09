@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1071326429890",
+    "firebase_url": "https://dbpmob-81554-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "dbpmob-81554",
+    "storage_bucket": "dbpmob-81554.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1071326429890:android:9bca8fc02388b32000315b",
+        "android_client_info": {
+          "package_name": "com.ahim.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdI2Rd0zNnMVmkTYFOwQgpc64s_dlgtF0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

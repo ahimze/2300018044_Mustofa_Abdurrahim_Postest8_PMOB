@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Title Input -->
+        <EditText
+            android:id="@+id/editTextTitleBook"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Task title"
+            android:padding="12dp"
+            android:background="@drawable/bg_edittext"
+            android:textSize="16sp" />
+
+        <!-- Description Input -->
+        <EditText
+            android:id="@+id/editTextDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Description (OPSIONAL)"
+            android:padding="12dp"
+            android:background="@drawable/bg_edittext"
+            android:layout_marginTop="14dp"
+            android:lines="3"
+            android:gravity="top"
+            android:textSize="16sp" />
+
+        <!-- Deadline Picker -->
+        <EditText
+            android:id="@+id/editTextRelease"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Deadline (DD/MM/YYYY)"
+            android:padding="12dp"
+            android:background="@drawable/bg_edittext"
+            android:layout_marginTop="14dp"
+            android:focusable="false"
+            android:textSize="16sp"
+            android:drawableEnd="@drawable/ic_calendar"
+            android:drawablePadding="10dp" />
+
+    </LinearLayout>
+
+</ScrollView>
